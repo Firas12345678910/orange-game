@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange Juice Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1>🍊 Orange Juice Game</h1>
+            <div class="total-points">Total Points: <span id="totalPoints">0</span></div>
+        </header>
+        
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="game">Game</button>
+            <button class="tab-btn" data-tab="skins">Skins</button>
+            <button class="tab-btn" data-tab="stats">Stats</button>
+        </nav>
+        
+        <main class="main-content">
+            <div class="tab-content active" id="game-tab">
+                <div class="game-container">
+                    <div class="juice-container" id="juiceContainer"></div>
+                    <div class="orange" id="orange">
+                        <div class="orange-text">Click Me!</div>
+                    </div>
+                    <div class="game-info">
+                        <div class="score">Juice Level: <span id="juiceLevel">0</span>%</div>
+                        <div class="points">Points: <span id="currentPoints">0</span></div>
+                        <div class="combo">Combo: x<span id="combo">1</span></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="skins-tab">
+                <div class="skins-container">
+                    <h2>🎨 Orange Skins</h2>
+                    <div class="points-balance">
+                        <div class="balance-card">
+                            <span class="balance-label">Available Points:</span>
+                            <span class="balance-amount" id="availablePoints">0</span>
+                        </div>
+                    </div>
+                    <div class="skins-grid" id="skinsGrid">
+                        <!-- Skins will be dynamically generated -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="stats-tab">
+                <div class="stats-container">
+                    <h2>📊 Game Statistics</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-label">Total Clicks</div>
+                            <div class="stat-value" id="totalClicks">0</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Games Completed</div>
+                            <div class="stat-value" id="gamesCompleted">0</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Total Play Time</div>
+                            <div class="stat-value" id="totalPlayTime">0s</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Best Combo</div>
+                            <div class="stat-value" id="bestCombo">x1</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Average Points/Game</div>
+                            <div class="stat-value" id="avgPoints">0</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Current Streak</div>
+                            <div class="stat-value" id="currentStreak">0</div>
+                        </div>
+                    </div>
+                    <button class="reset-btn" id="resetStats">Reset Statistics</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
